@@ -1,39 +1,44 @@
-[![🇻🇳 Tiếng Việt](https://img.shields.io/badge/Language-Ti%E1%BA%BFng%20Vi%E1%BB%87t-1e293b?style=flat-square)](README.md)
+# Vietnam Traffic Violation Lookup Bot (Python)
 
-# Bot-telegram-Tracuuphatnguoi
+A Telegram bot that helps vehicle owners in Vietnam look up recorded traffic violations and manage their own registered license plates.
 
-A Python Telegram bot for checking Vietnamese traffic violations (*phạt nguội*) by license plate, managing tracked plates, and sending automated weekly violation alerts.
+[Tiếng Việt — setup and usage](README.md) · [MIT License](LICENSE)
 
 ## Features
 
-- Register and manage vehicle license plates (`registered_plates.json`)
-- Query traffic violation records via external API
-- Interactive Telegram inline menu and command shortcuts (`/start`, `/dangky`, `/kiemtra`, `/danhsach`, `/huongdan`, `/lienhe`)
-- Automated weekly violation check every Monday with notifications
+- Register and list vehicle plates for personal tracking.
+- Query an external traffic violation data service.
+- Navigate the interactive Telegram menu.
+- Receive scheduled weekly lookup notifications.
 
-## Installation & Usage
+## Requirements
 
-1. **Clone and install dependencies**
-   ```bash
-   git clone https://github.com/lowji194/Bot-telegram-Tracuuphatnguoi.git
-   cd Bot-telegram-Tracuuphatnguoi
-   pip install -r requirements.txt
-   ```
+Python, the dependencies in requirements.txt, a Telegram bot created for your own use, and access to the configured external data service.
 
-2. **Configure your bot token**
-   Set the `TELEGRAM_BOT_TOKEN` environment variable (see `.env.example`) or replace the fallback value in `bot.py`.
+## Setup
 
-3. **Run the bot**
-   ```bash
-   python bot.py
-   ```
+```bash
+git clone https://github.com/lowji194/Bot-telegram-Tracuuphatnguoi.git
+cd Bot-telegram-Tracuuphatnguoi
+pip install -r requirements.txt
+```
+
+Review [.env.example](.env.example) and configure TELEGRAM_BOT_TOKEN securely in the process environment. Do not reuse published sample values.
+
+```bash
+python bot.py
+```
+
+Use the Telegram menu to register or look up a vehicle you own or are authorized to check.
+
+## Data and limitations
+
+The project stores registered plates in a local JSON file. Protect that data and the bot token. Results depend on the external lookup service; absence of a result is not proof that no violation exists. For authoritative information, consult the relevant Vietnamese traffic authority. Respect verification challenges and service limits.
+
+## Troubleshooting
+
+Check bot token configuration, dependency installation, network connectivity and external service availability. Use synthetic plates or redacted logs when reporting a bug.
 
 ## License
 
-Released under the [MIT License](LICENSE).
-
-## Contact
-
-- **Website:** [theloi.io.vn](https://theloi.io.vn)
-- **Telegram:** [@theloi194](https://t.me/theloi194)
-- **Facebook:** [Lowji194](https://facebook.com/Lowji194)
+[MIT](LICENSE). Maintained by [lowji194](https://theloi.io.vn). Independent project, not a government service.
